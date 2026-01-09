@@ -33,8 +33,9 @@ A framework that prevents AI from forgetting goals, skipping steps, and producin
 # 1. Clone
 git clone https://github.com/timwhitez/ICSP.git
 
-# 2. Copy to your project
-cp -r ICSP/.claude your-project/
+# 2. Copy `claude` into your project and rename it to `.claude`
+# If using from ICSP repo, use `ICSP/claude`; if using this repo, use `./claude`
+cp -r ICSP/claude your-project/.claude
 
 # 3. Set permissions (Linux/macOS)
 chmod +x your-project/.claude/hooks/*.py
@@ -48,6 +49,11 @@ cd your-project && claude
 # 6. Run your first task
 /icsp-run implement user login feature
 ```
+
+### Directory Naming
+- The directory name in this repository is `claude` to avoid hidden dot-prefixed folders being ignored in some tooling.
+- When using it in your own project, copy and rename it to `.claude` (i.e., `your-project/.claude`) to align with Claude Code conventions.
+- Do not rename the directory to `.claude` inside this repository; only use the dot prefix in your target project.
 
 ## Commands
 

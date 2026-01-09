@@ -318,8 +318,8 @@ Three-tier memory corresponds to different information lifecycles:
 # 1. Clone the repository
 git clone https://github.com/timwhitez/ICSP.git
 
-# 2. Copy .claude to your project
-cp -r ICSP/.claude your-project/
+# 2. Copy `claude` into your project and rename it to `.claude`
+cp -r ICSP/claude your-project/.claude
 
 # 3. Set permissions (Linux/macOS)
 chmod +x your-project/.claude/hooks/*.py
@@ -333,6 +333,11 @@ cd your-project && claude
 # 6. Run your first ICSP task
 /icsp-run your task description
 ```
+
+### Directory Naming
+- This repository keeps the folder name as `claude` to avoid issues with dot-prefixed hidden directories on platforms like GitHub.
+- When using it in your own project, copy and rename it to `.claude` (i.e., `your-project/.claude`) to align with Claude Code conventions.
+- Do not rename it to `.claude` inside this repository; only use the dot prefix in your target project.
 
 ## System Requirements
 

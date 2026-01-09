@@ -320,8 +320,9 @@ Hook 是框架的自动化核心，在 Claude Code 的关键事件点自动执�
 # 1. 克隆仓库
 git clone https://github.com/timwhitez/ICSP.git
 
-# 2. 复制 .claude 到你的项目
-cp -r ICSP/.claude your-project/
+# 2. 将仓库中的 `claude` 复制到你的项目，并重命名为 `.claude`
+# 如果你是从 ICSP 仓库使用，请用 `ICSP/claude`；若在当前仓库中，使用 `./claude`
+cp -r ICSP/claude your-project/.claude
 
 # 3. 设置权限 (Linux/macOS)
 chmod +x your-project/.claude/hooks/*.py
@@ -335,6 +336,11 @@ cd your-project && claude
 # 6. 运行你的第一个任务
 /icsp-run 你的任务描述
 ```
+
+### 目录命名说明
+- 本仓库保留目录名为 `claude`，避免以点开头的隐藏目录在 GitHub 等平台同步异常。
+- 使用时请在你的项目中复制并重命名为 `.claude`（即 `your-project/.claude`），以符合 Claude Code 的约定。
+- 不要在本仓库中直接改为 `.claude`；仅在你的目标项目中使用点前缀即可。
 
 ## 系统要求
 
